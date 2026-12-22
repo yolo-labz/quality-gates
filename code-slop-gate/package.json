@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "aislop": "0.25.0",
-    "jscpd": "^5.4.3"
+    "jscpd": "^5.4.4"
   },
   "overrides": {
     "react": "19.2.6"
