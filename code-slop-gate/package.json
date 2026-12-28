@@ -10,7 +10,7 @@
     "test:jscpd-ratchet": "./test-jscpd-ratchet.sh"
   },
   "devDependencies": {
-    "aislop": "0.25.0",
+    "aislop": "0.25.1",
     "jscpd": "^5.4.4"
   },
   "overrides": {
